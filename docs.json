@@ -114,8 +114,7 @@
             "group": "Operations",
             "pages": [
               "sunlicense/services/managed-hosting",
-              "sunlicense/other/disaster-management",
-              "sunlicense/security/acknowledgments"
+              "sunlicense/other/disaster-management"
             ]
           }
         ]
